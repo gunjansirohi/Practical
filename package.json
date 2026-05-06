@@ -1,0 +1,23 @@
+{
+  "name": "practical",
+  "version": "1.0.0",
+  "description": "Problem 2: Express Middleware + Route Protection\r Task:\r Build an Express app with:\r ● A custom middleware authMiddleware\r ● Middleware should allow access only if request header contains:\r Authorization: admin123\r Routes:\r ● /public → accessible to everyone\r ● /private → protected route (use middleware)\r Expected Output:\r ● Unauthorized → 403 Access Denied\r ● Authorized → Welcome to private route",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gunjansirohi/Practical.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gunjansirohi/Practical/issues"
+  },
+  "homepage": "https://github.com/gunjansirohi/Practical#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
